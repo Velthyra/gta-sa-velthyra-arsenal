@@ -1,0 +1,22 @@
+engine.lib Lisansı
+Copyright (c) 2026 Velthyra. Tüm hakları saklıdır.
+
+Bu lisans engine.lib dosyasını ve onun derlenmiş eklentilerin (örneğin
+hazir/VelthyraArsenal.asi) içinde yer alan kodunu kapsar. Bu kısım MIT lisansına
+dahil değildir.
+
+İzin verilenler
+- Velthyra Arsenal eklentisini ya da ondan türetilen ücretsiz bir eklentiyi derlemek
+  için kullanmak
+- Değiştirmeden, bu lisans metniyle ve bu projeyle ya da ondan türetilen
+  ücretsiz bir projeyle birlikte paylaşmak
+- Derlenmiş eklentinin içinde ücretsiz dağıtmak
+
+İzin verilmeyenler
+- Yasanın açıkça izin verdiği haller dışında kaynak koda geri çevirmek,
+  parçalarına ayırmak veya içindeki bilgileri çıkarıp yayınlamak
+- Değiştirmek, tek başına yayınlamak, satmak veya ücretli bir üründe kullanmak
+- Kendi eserin gibi göstermek
+
+Dosya olduğu gibi, hiçbir garanti verilmeden sunulur. Kullanımından doğan
+zararlardan hak sahibi sorumlu tutulamaz.
